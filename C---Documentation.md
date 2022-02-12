@@ -1,3 +1,6 @@
+### Operators
+There is 4 types of operators in C--.
+
 #### Calculating Operators
 All of these operators used on numbers. 
 If we assume `A=20` and `B=10` we have something like this : 
