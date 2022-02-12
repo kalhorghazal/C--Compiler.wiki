@@ -1,3 +1,15 @@
+#### Calculating Operators
+All of these operators used on numbers. 
+If we assume `A=20` and `B=10` we have something like this : 
+
+|Example	  |Description  |Associative | Operator|
+|--|--|--|--|
+| `A + B = 30` | Add |Left | `+`| 
+| `A - B = 10` | Sub |Left | `-`| 
+| `A * B = 200` | Mult |Left | `-`| 
+|`A/B = 2`   `B/A = 0`|Div| Left|`/`|
+|`-A=-20`|Minus| Right|`-`|
+
 #### Comparison Operators
 These operators compare two value and their output is `true` or `false`
 
