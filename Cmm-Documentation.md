@@ -1,5 +1,5 @@
 ### Operators
-There is 4 types of operators in C--.
+There are 4 types of operators in C--.
 
 #### Calculating Operators
 All of these operators used on numbers. 
