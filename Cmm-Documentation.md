@@ -2,7 +2,7 @@ C-- is a general-purpose, procedural programming language like `C`.
 
 There is a main function in this language that executes at first.
 
-Codes of this language contained in a file with `.cmm` suffix.
+Codes of this language are in a file with the `.cmm` suffix.
 
 ### General Structure
 
