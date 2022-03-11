@@ -32,6 +32,13 @@ end
 * This language is case sensitive.
 * `tab` and `space` doesn't change​ the ​output of the ​program.
 
+### Types 
+C-- has two primitive types : 
+* `int`
+* `bool`
+
+Moreover, C-- has `list` and `fptr` types.
+
 ### Operators
 There are 4 types of operators in C--.
 
