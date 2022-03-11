@@ -1,3 +1,26 @@
+### General Structure
+
+A program in C-- language contains these parts : 
+* Struct Declarations
+* Function Declarations
+* main Declaration
+
+A simple C-- program is like this : 
+```
+struct Student begin
+    int grade
+    bool pass
+end
+
+bool check_pass(struct Student std)
+    return std.pass
+
+main() begin
+    struct Student std;
+    display(check_pass(std));
+end
+```
+
 ### Operators
 There are 4 types of operators in C--.
 
