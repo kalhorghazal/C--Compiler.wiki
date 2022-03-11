@@ -27,6 +27,11 @@ main() begin
 end
 ```
 
+### Syntactic Rules
+
+* This language is case sensitive.
+* `tab` and `space` doesn't change​ the ​output of the ​program.
+
 ### Operators
 There are 4 types of operators in C--.
 
